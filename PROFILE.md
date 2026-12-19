@@ -6,3 +6,4 @@ Welcome to my GitHub profile!
 お
 し
 です
+！
